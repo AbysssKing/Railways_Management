@@ -1,0 +1,131 @@
+# Rail Traffic AI Configuration
+# =============================
+
+# Database Configuration
+database:
+  host: localhost
+  port: 5432
+  name: rail_traffic_ai
+  user: postgres
+  password: ""  # Set via environment variable DATABASE_PASSWORD
+  pool_size: 10
+  max_overflow: 20
+
+# NTES (National Train Enquiry System) API Configuration
+ntes:
+  base_url: "https://api.railway.gov.in"
+  api_key: ""  # Set via environment variable NTES_API_KEY
+  rate_limit_delay: 1.0  # seconds between requests
+  max_retries: 3
+  timeout: 30
+  cache_ttl: 300  # 5 minutes
+
+# Weather API Configuration
+weather:
+  api_key: ""  # Set via environment variable WEATHER_API_KEY
+  base_url: "https://api.openweathermap.org/data/2.5"
+  cache_ttl: 3600  # 1 hour
+
+# Holiday API Configuration
+holidays:
+  api_key: ""  # Set via environment variable HOLIDAY_API_KEY
+  base_url: "https://date.nager.at/api/v3"
+  cache_ttl: 86400  # 24 hours
+
+# Data Pipeline Configuration
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  external_dir: "data/external"
+  synthetic_dir: "data/synthetic"
+  cache_ttl: 3600  # 1 hour
+  max_file_size_mb: 100
+
+# ML Model Configuration
+models:
+  model_dir: "models"
+  batch_size: 32
+  learning_rate: 0.001
+  epochs: 100
+  validation_split: 0.2
+  early_stopping_patience: 10
+
+# Optimization Configuration
+optimization:
+  solver_timeout: 300  # seconds
+  max_iterations: 1000
+  tolerance: 1e-6
+  parallel_workers: 4
+
+# Dashboard Configuration
+dashboard:
+  host: "0.0.0.0"
+  port: 5000
+  debug: false
+  secret_key: "dev-secret-key"  # Change in production
+
+# Logging Configuration
+logging:
+  level: "INFO"
+  log_dir: "logs"
+  log_format: "%(asctime)s - %(name)s - %(levelname)s - %(filename)s:%(lineno)d - %(message)s"
+  max_file_size_mb: 10
+  backup_count: 5
+
+# External Data Configuration
+external:
+  cache_ttl: 3600  # 1 hour
+  update_interval: 1800  # 30 minutes
+  max_retries: 3
+
+# Feature Engineering Configuration
+features:
+  time_features:
+    - "hour"
+    - "minute"
+    - "day_of_week"
+    - "is_weekend"
+    - "is_peak_hour"
+  
+  weather_features:
+    - "temperature"
+    - "humidity"
+    - "pressure"
+    - "wind_speed"
+    - "weather_condition"
+    - "visibility"
+  
+  delay_features:
+    - "is_delayed"
+    - "delay_category"
+    - "historical_avg_delay"
+  
+  route_features:
+    - "total_stations"
+    - "route_distance"
+    - "avg_speed_kmh"
+
+# Model Training Configuration
+training:
+  test_size: 0.2
+  random_state: 42
+  cross_validation_folds: 5
+  feature_selection_threshold: 0.01
+  
+  # Hyperparameter tuning
+  hyperparameter_tuning:
+    enabled: true
+    n_trials: 100
+    timeout: 3600  # 1 hour
+
+# Production Configuration
+production:
+  enable_caching: true
+  enable_monitoring: true
+  enable_alerting: true
+  
+  # Performance thresholds
+  performance_thresholds:
+    max_delay_prediction_error: 15  # minutes
+    min_model_accuracy: 0.8
+    max_response_time: 5  # seconds

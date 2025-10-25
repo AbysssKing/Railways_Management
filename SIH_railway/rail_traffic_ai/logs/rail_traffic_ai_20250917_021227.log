@@ -1,0 +1,54 @@
+2025-09-17 02:12:27,580 - src.utils.logger - INFO - logger.py:62 - Logging initialized - Level: INFO, File: logs/rail_traffic_ai_20250917_021227.log
+2025-09-17 02:12:27,580 - __main__ - INFO - example_usage.py:29 - Starting Rail Traffic AI Data Pipeline Example
+2025-09-17 02:12:27,584 - src.utils.config - INFO - config.py:208 - Loaded configuration from config.yaml
+2025-09-17 02:12:27,584 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:64 - No API key found for NTES. Some endpoints may not work.
+2025-09-17 02:12:27,584 - __main__ - INFO - example_usage.py:41 - === Example 1: Fetching Train Data ===
+2025-09-17 02:12:28,716 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 1), retrying in 1s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12345&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b140>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:30,848 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 2), retrying in 2s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12345&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71ab40>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:33,963 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 3), retrying in 4s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12345&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71ab10>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:39,084 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:93 - Failed to fetch data from https://api.railway.gov.in/api/train/schedule after 3 retries: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12345&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b170>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:39,085 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:320 - Failed to fetch data for train 12345: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12345&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b170>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:40,209 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 1), retrying in 1s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12346&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71bb60>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:42,342 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 2), retrying in 2s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12346&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b920>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:45,469 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 3), retrying in 4s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12346&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b9e0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:50,580 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:93 - Failed to fetch data from https://api.railway.gov.in/api/train/schedule after 3 retries: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12346&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71bec0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:50,580 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:320 - Failed to fetch data for train 12346: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12346&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71bec0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:51,694 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 1), retrying in 1s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12347&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b590>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:53,813 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 2), retrying in 2s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12347&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b710>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:12:56,910 - src.data_pipeline.fetch_ntes - WARNING - fetch_ntes.py:97 - Request failed (attempt 3), retrying in 4s: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12347&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71b7a0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:13:02,030 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:93 - Failed to fetch data from https://api.railway.gov.in/api/train/schedule after 3 retries: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12347&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71aba0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:13:02,030 - src.data_pipeline.fetch_ntes - ERROR - fetch_ntes.py:320 - Failed to fetch data for train 12347: HTTPSConnectionPool(host='api.railway.gov.in', port=443): Max retries exceeded with url: /api/train/schedule?train_number=12347&date=2025-09-17 (Caused by NameResolutionError("<urllib3.connection.HTTPSConnection object at 0x7408ce71aba0>: Failed to resolve 'api.railway.gov.in' ([Errno -2] Name or service not known)"))
+2025-09-17 02:13:02,034 - src.data_pipeline.fetch_ntes - INFO - fetch_ntes.py:276 - Saved raw data to data/raw/bulk_data/bulk_trains_2025-09-17_2025-09-17_20250917_021302.json
+2025-09-17 02:13:02,034 - src.data_pipeline.fetch_ntes - INFO - fetch_ntes.py:330 - Fetched bulk data for 0 trains
+2025-09-17 02:13:02,034 - __main__ - INFO - example_usage.py:50 - Fetched data for 0 trains
+2025-09-17 02:13:02,034 - __main__ - INFO - example_usage.py:53 - === Example 2: Processing Data ===
+2025-09-17 02:13:02,034 - src.data_pipeline.preprocess - INFO - preprocess.py:84 - Cleaning 2 train schedule records
+2025-09-17 02:13:02,037 - __main__ - ERROR - example_usage.py:123 - Example failed: unhashable type: 'list'
+Traceback (most recent call last):
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/example_usage.py", line 80, in example_data_pipeline
+    schedule_df = preprocessor.clean_train_schedule_data(sample_schedule_data)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/src/data_pipeline/preprocess.py", line 121, in clean_train_schedule_data
+    df = self._clean_dataframe(df)
+         ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/src/data_pipeline/preprocess.py", line 381, in _clean_dataframe
+    df = df.drop_duplicates()
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 6825, in drop_duplicates
+    result = self[-self.duplicated(subset, keep=keep)]
+                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 6965, in duplicated
+    labels, shape = map(list, zip(*map(f, vals)))
+                              ^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/.venv/lib/python3.12/site-packages/pandas/core/frame.py", line 6933, in f
+    labels, shape = algorithms.factorize(vals, size_hint=len(self))
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/.venv/lib/python3.12/site-packages/pandas/core/algorithms.py", line 795, in factorize
+    codes, uniques = factorize_array(
+                     ^^^^^^^^^^^^^^^^
+  File "/home/pratik/Documents/WORK/project/SIH_railway/rail_traffic_ai/.venv/lib/python3.12/site-packages/pandas/core/algorithms.py", line 595, in factorize_array
+    uniques, codes = table.factorize(
+                     ^^^^^^^^^^^^^^^^
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7293, in pandas._libs.hashtable.PyObjectHashTable.factorize
+  File "pandas/_libs/hashtable_class_helper.pxi", line 7203, in pandas._libs.hashtable.PyObjectHashTable._unique
+TypeError: unhashable type: 'list'
